@@ -19,7 +19,7 @@ print(8 in x)
 ```
 
 ## Output
-<img width="1237" height="487" alt="Screenshot 2026-12-20 192546" src="https://github.com/user-attachments/assets/0d6b20f9-341f-4ee0-96f3-4074ab59704c" /> 
+<img width="1132" height="332" alt="image" src="https://github.com/user-attachments/assets/d79bf6de-c3c3-4357-bbc0-c9dbd7c2053f" /> 
 
 
 ## Result
