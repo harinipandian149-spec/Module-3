@@ -15,19 +15,15 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 ```
-import re
-
 l1 = []
 items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
-
-for word in items:
-    if not re.search(r"e", word):
-        l1.append(word)
-
-print(l1)
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+print("Words without 'e':", l1)
 ```
 ## Output
-<img width="1262" height="470" alt="Screenshot 2026-12-20 191804" src="https://github.com/user-attachments/assets/751cb926-232a-4437-818d-39ea10a6266b" /> 
+<img width="777" height="232" alt="image" src="https://github.com/user-attachments/assets/01490781-0071-44e7-b17a-ba77ffa13777" />
 
 
 ## Result
