@@ -13,18 +13,15 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 ```
-text = "google"
-reversed_text = text[::-1]
-
-if text == reversed_text:
-    print("Palindrome")
+s=a[::-1]
+if a==s:
+    print("The entered string is palindrome")
 else:
-    print("Not a palindrome")
+    print("The entered string is not palindrome")
 ```
 
 ## Output
-<img width="1352" height="520" alt="Screenshot 2026-12-20 192341" src="https://github.com/user-attachments/assets/4ca64e99-f58e-4653-a3d1-e9ce19981a4b" /> 
-
+<img width="1107" height="187" alt="image" src="https://github.com/user-attachments/assets/14ea296f-81ef-4e0e-bc23-07b9c48f64aa" />
 
 ## Result
 We wrote  a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
