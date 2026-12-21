@@ -17,24 +17,15 @@ To write a Python program that accepts a string and removes the character at a s
 ## 💻 Program
 
 ```
-def remove(text):
-    n = int(input())
-    result = ""
+def remove(a):
+    for i in range(0,len(a)):
+        if(i!=n):
+            print(a[i],end='')
 
-    for i in range(len(text)):
-        if i != n:
-            result += text[i]
-
-    return result
-
-
-text = input()
-print(remove(text))
 ```
 
 ## Output
-<img width="1415" height="555" alt="Screenshot 2026-12-20 192125" src="https://github.com/user-attachments/assets/568b82b8-5b86-439f-bc57-b17a33f02bcf" /> 
-
+<img width="915" height="257" alt="image" src="https://github.com/user-attachments/assets/e6a56c24-4372-4290-934e-09f2ca76d0b2" />
 
 ## Result
 We wrote a Python program that accepts a string and removes the character at a specified index.
